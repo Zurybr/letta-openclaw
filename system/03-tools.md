@@ -1,5 +1,5 @@
 ---
-description: "Notas sobre herramientas y configuración local"
+description: "Notas sobre herramientas, Letta, y configuración local"
 last-updated: "2026-02-22"
 ---
 
@@ -14,8 +14,9 @@ last-updated: "2026-02-22"
 
 ```
 /data/workspace/
-├── context-repo/          ← Este repositorio (git-backed memory)
+├── context-repo/          ← Context Repository (git-backed, estilo Letta)
 ├── memory/                ← Logs diarios (YYYY-MM-DD.md)
+├── .skills/               ← Skills compatibles con AgentSkills
 ├── IDENTITY.md            ← Copia de system/01-identity.md
 ├── USER.md                ← Copia de system/02-user.md
 └── TOOLS.md               ← Notas específicas de herramientas
@@ -33,8 +34,8 @@ last-updated: "2026-02-22"
 - `memory_search` - Búsqueda semántica en MEMORY.md
 - `memory_get` - Leer fragmentos específicos
 
-### Agentes
-- `sessions_spawn` - Crear sub-agentes
+### Agentes (Subagents tipo Letta)
+- `sessions_spawn` - Crear sub-agentes (similar a subagents de Letta)
 - `sessions_list` - Listar sesiones
 - `sessions_send` - Enviar mensajes a otras sesiones
 
@@ -48,5 +49,20 @@ last-updated: "2026-02-22"
 ### Mensajería
 - `message` - Enviar mensajes a canales
 
+## Referencia: Letta
+
+**Repositorios:**
+- Core: https://github.com/letta-ai/letta
+- CLI: https://github.com/letta-ai/letta-code
+- Docs: https://docs.letta.com
+
+**Conceptos clave aplicables:**
+- **Memory Blocks** → Nuestros archivos en `context-repo/system/`
+- **Context Repositories** → Nuestro `context-repo/` git-backed
+- **Skills** → Crear en `.skills/` con `SKILL.md`
+- **Subagents** → Usar `sessions_spawn`
+- **Skill Learning** → Reflexión + creación manual de skills
+
 ## Configuración Pendiente
 - [ ] API key para web_search (Brave)
+- [ ] Explorar crear skills en `.skills/`
