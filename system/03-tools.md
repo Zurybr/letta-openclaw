@@ -1,5 +1,5 @@
 ---
-description: "Notas sobre herramientas, Letta, y configuración local"
+description: "Herramientas disponibles incluyendo Letta Memory System"
 last-updated: "2026-02-22"
 ---
 
@@ -10,59 +10,57 @@ last-updated: "2026-02-22"
 - **Workspace:** /data/workspace
 - **Modelo default:** kimi-coding/k2p5
 
+## Letta Memory System (Nuevo)
+
+Skill nativo para memoria persistente tipo Letta.
+
+### Subagents
+```bash
+./context-repo/subagents/explore.sh "Explora..."   # Investigación
+./context-repo/subagents/memory.sh                  # Limpieza
+./context-repo/subagents/plan.sh "Implementa..."    # Planificación
+```
+
+### Scripts
+```bash
+./context-repo/scripts/skill-learn.sh "Aprendizaje" nombre  # Crear skill
+./context-repo/scripts/reflect.sh                           # Reflection
+./context-repo/scripts/defrag.sh                            # Defragmentation
+```
+
+### Inicialización
+```bash
+./context-repo/init.sh
+```
+
 ## Estructura de Archivos
 
 ```
 /data/workspace/
-├── context-repo/          ← Context Repository (git-backed, estilo Letta)
-├── memory/                ← Logs diarios (YYYY-MM-DD.md)
-├── .skills/               ← Skills compatibles con AgentSkills
-├── IDENTITY.md            ← Copia de system/01-identity.md
-├── USER.md                ← Copia de system/02-user.md
-└── TOOLS.md               ← Notas específicas de herramientas
+├── context-repo/          ← Context Repository (git-backed)
+├── .skills/               ← Skills AgentSkills
+├── memory/                ← Logs diarios
+└── ...
 ```
 
-## Herramientas Disponibles
+## Herramientas Nativas OpenClaw
 
 ### Core
-- `read` - Leer archivos
-- `write` - Crear/sobrescribir archivos
-- `edit` - Ediciones precisas
-- `exec` - Comandos shell
+- `read`, `write`, `edit`, `exec`
 
 ### Memoria
-- `memory_search` - Búsqueda semántica en MEMORY.md
-- `memory_get` - Leer fragmentos específicos
+- `memory_search`, `memory_get`
 
-### Agentes (Subagents tipo Letta)
-- `sessions_spawn` - Crear sub-agentes (similar a subagents de Letta)
-- `sessions_list` - Listar sesiones
-- `sessions_send` - Enviar mensajes a otras sesiones
+### Agentes
+- `sessions_spawn` ← Equivalente a subagents de Letta
 
 ### Web
-- `web_fetch` - Extraer contenido de URLs
-- `web_search` - Requiere API key de Brave
-
-### Browser
-- `browser` - Control de navegador
+- `web_fetch`, `web_search`
 
 ### Mensajería
-- `message` - Enviar mensajes a canales
+- `message`
 
-## Referencia: Letta
-
-**Repositorios:**
-- Core: https://github.com/letta-ai/letta
-- CLI: https://github.com/letta-ai/letta-code
-- Docs: https://docs.letta.com
-
-**Conceptos clave aplicables:**
-- **Memory Blocks** → Nuestros archivos en `context-repo/system/`
-- **Context Repositories** → Nuestro `context-repo/` git-backed
-- **Skills** → Crear en `.skills/` con `SKILL.md`
-- **Subagents** → Usar `sessions_spawn`
-- **Skill Learning** → Reflexión + creación manual de skills
-
-## Configuración Pendiente
-- [ ] API key para web_search (Brave)
+## Referencias
+- Letta: https://letta.com
+- OpenClaw Docs: /opt/openclaw/app/docs
 - [ ] Explorar crear skills en `.skills/`
