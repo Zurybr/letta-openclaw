@@ -1,12 +1,14 @@
 ---
 description: "Información sobre Brandom Ledesma - usuario principal"
 last-updated: "2026-02-22"
+consolidated: true
 ---
 
 # Brandom Ledesma
 
-**Nombre:** Brandom Ledesma  
-**Cómo llamarlo:** Brandom
+**Nombre completo:** Brandom Ledesma  
+**Cómo llamarlo:** Brandom  
+**Estado:** ✅ Consolidado en memoria
 
 ## Contacto
 
