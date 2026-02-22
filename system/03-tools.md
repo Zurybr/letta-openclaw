@@ -10,6 +10,20 @@ last-updated: "2026-02-22"
 - **Workspace:** /data/workspace
 - **Modelo default:** kimi-coding/k2p5
 
+## GitHub CLI
+**Estado:** ✅ Instalado y autenticado
+**Usuario:** Zurybr
+**Token scopes:** admin:enterprise, repo, workflow, copilot, etc.
+
+### Comandos útiles
+```bash
+gh repo list                    # Listar repositorios
+gh repo clone owner/repo        # Clonar repositorio
+gh issue list                   # Listar issues
+gh pr list                      # Listar PRs
+gh auth status                  # Ver estado de autenticación
+```
+
 ## Letta Memory System (Nuevo)
 
 Skill nativo para memoria persistente tipo Letta.
